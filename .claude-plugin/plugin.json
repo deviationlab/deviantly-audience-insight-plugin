@@ -1,0 +1,21 @@
+{
+  "name": "deviantly-audience-insight",
+  "displayName": "Deviantly \u2013 Audience Insight",
+  "version": "0.1.0",
+  "description": "Mine real TikTok and YouTube comments to uncover audience signals, complaints, pain points, real questions, and buyer-intent winning messages without fabricated demographics.",
+  "author": {
+    "name": "Deviantly",
+    "url": "https://deviantly.ai/claude"
+  },
+  "homepage": "https://deviantly.ai/claude",
+  "license": "MIT",
+  "keywords": [
+    "audience",
+    "comments",
+    "pain-points",
+    "purchase-intent",
+    "tiktok",
+    "youtube",
+    "marketing"
+  ]
+}
