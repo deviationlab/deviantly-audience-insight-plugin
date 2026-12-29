@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "deviantly": {
+    "deviantly-audience-insight": {
       "type": "http",
-      "url": "https://mcp.deviantly.ai/mcp"
+      "url": "https://mcp.deviantly.ai/mcp/audience-insight"
     }
   }
 }
