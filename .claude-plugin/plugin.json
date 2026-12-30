@@ -1,14 +1,13 @@
 {
   "name": "deviantly-audience-insight",
-  "displayName": "Deviantly \u2013 Audience Insight",
+  "displayName": "Deviantly – Audience Insight",
   "version": "1.0.0",
-  "description": "Mine real TikTok and YouTube video comments to uncover evidence-backed audience signals, top praise, complaints, repeated questions, ranked pain points, and authentic purchase-intent winning messages\u2014grounded strictly in real quotes without fabricated demographics.",
+  "description": "Mine real TikTok and YouTube video comments to uncover evidence-backed audience signals, top praise, complaints, repeated questions, ranked pain points, and authentic purchase-intent winning messages—grounded strictly in real quotes without fabricated demographics.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "privacyPolicyUrl": "https://deviantly.ai/privacy",
   "repository": "https://github.com/deviationlab/deviantly-audience-insight-plugin",
   "license": "MIT",
   "keywords": [

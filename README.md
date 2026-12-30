@@ -28,7 +28,7 @@ Marketers, product managers, copywriters, ecommerce brands, agencies, and creato
 
 ## How to use
 
-1. Enable **Deviantly – Audience Insight** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-audience-insight --marketplace deviationlab/deviantly-audience-insight-plugin`) and sign in with your Deviantly account via OAuth.
+1. Enable **Deviantly – Audience Insight** in Claude's Plugins or Connectors view and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
 3. Ask about any topic, niche, or specific video ID in plain language.
 
