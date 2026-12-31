@@ -1,8 +1,8 @@
-# Deviantly – Audience Insight for Claude
+# Murmurly - Audience Research for Claude
 
-**Hear what your audience actually says in real TikTok and YouTube comments.**
+**Turn public audience discussions into evidence-backed pain points, objections, and buying-intent insights.**
 
-Deviantly Audience Insight mines real short-form video comments to build evidence-backed audience signals, group praise and objections, rank top customer pain points, and extract genuine buyer-intent phrases for product and ad messaging.
+Murmurly (by Deviantly) brings structured voice-of-customer research into Claude: inspect audience engagement signals, synthesize praise and complaints, rank recurring pain points, and surface high-intent buyer questions grounded in verbatim viewer feedback.
 
 [Website](https://deviantly.ai) · [Open the app](https://app.deviantly.ai) · [Plans](https://deviantly.ai/pricing) · [Docs](https://mcp.deviantly.ai/docs) · [Support](https://deviantly.ai/claude/support) · [Privacy](https://deviantly.ai/privacy)
 
@@ -10,39 +10,40 @@ Deviantly Audience Insight mines real short-form video comments to build evidenc
 
 | Skill | Use it to | Try asking |
 | --- | --- | --- |
-| `audience-profile` | Summarize observed languages, countries, platform split, and engagement from real comments | *"Build an audience profile for 'skincare' viewers in the United States over the last 30 days."* |
-| `mine-comments` | Group top-liked comments into praise, complaints, repeated questions, and objections | *"Mine top comments on 'matcha' videos in the United States and group them by praise, complaints, and questions."* |
-| `find-pain-points` | Rank recurring frustrations and friction points weighted by likes and replies | *"Find and rank the biggest viewer frustrations around 'hair' products in the United States."* |
-| `winning-messages` | Extract real purchase-intent comments and turn buyer wording into messaging angles | *"Pull real buying-intent comments about 'skincare' in the United States and suggest 4 winning ad angles."* |
+| `audience-profile` | Measure observed audience activity, language split, and regional mix for a topic or video | *"Profile the audience reacting to retinol skincare videos in the United States over the last 30 days."* |
+| `mine-comments` | Cluster top audience reactions into praise, complaints, questions, and objections | *"Summarize what viewers praise and complain about on skincare videos in the United States."* |
+| `find-pain-points` | Rank recurring frustrations, product defects, and price or quality objections | *"Find the top customer pain points around acne patches over the last 30 days."* |
+| `winning-messages` | Extract high-intent buying questions and exact customer phrasing for copywriting | *"Surface buyer-intent questions and exact phrasing from audiences asking about matcha."* |
 
 ### Example prompts
 
-- Build an evidence-backed audience profile for "skincare" in the United States over the last 30 days.
-- Mine comments about "matcha" in the United States and separate praise, complaints, questions, and buying objections.
-- Rank the biggest customer pain points in "hair" comments weighted by likes and replies.
-- Extract genuine buyer-intent comments (asking for link, price, restock, or brand) and draft 4 persuasive hooks.
+- Give me an audience research brief on "skincare" in the United States over the last 30 days.
+- What are the top recurring customer pain points around "retinol" right now?
+- Surface high-intent buyer questions asking where to buy or how much a product costs in Vietnam.
+- Summarize praise, objections, and questions for this specific video ID.
+- Show language split and engagement signals for audiences discussing "unboxing" in the US.
 
 ## Who it is for
 
-Marketers, product managers, copywriters, ecommerce brands, agencies, and creators doing voice-of-customer research.
+Product managers, consumer researchers, growth marketers, brand strategists, copywriters, and founders validating positioning and messaging with real customer language.
 
 ## How to use
 
-1. Enable **Deviantly – Audience Insight** in Claude's Plugins or Connectors view and sign in with your Deviantly account via OAuth.
+1. Enable **Murmurly - Audience Research** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install murmurly --marketplace deviationlab/murmurly-claude-plugin`) and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
-3. Ask about any topic, niche, or specific video ID in plain language.
+3. Ask about any topic, country, language, or video ID in plain language.
 
 ## Good to know
 
-- Country filters use full English country names (such as `United States` or `Vietnam`) rather than ISO-2 codes.
-- Audience profiles report only observed comment metadata (languages, countries, platform split, likes, and real quotes)—never fabricated age, gender, or income demographics.
-- Comment coverage currently spans public TikTok and YouTube comments.
+- Country filters accept full English country names (such as `United States`, `Vietnam`, or `United Kingdom`) as well as ISO-2 codes (`US`, `VN`, `GB`).
+- Audience signals reflect observed discussion metadata (comment counts, engagement, languages, and active regions); Murmurly never fabricates age, gender, or income demographics.
+- Lookback windows support 1–90 days (default 30 days).
 
 ## Data and privacy
 
 - **Zero local code execution**: This plugin contains only Markdown skills and JSON configuration—no binaries, scripts, or hardcoded API keys.
-- **Hosted service**: The plugin connects to `https://mcp.deviantly.ai/mcp/audience-insight` via OAuth. It reads public comment data available to your Deviantly account and sends your research questions to that service.
-- **Read-only research**: All research tools are read-only; the only write action is an optional user-initiated feedback report. The plugin stores nothing locally and does not access your local files, email, or other accounts.
+- **Hosted service**: The plugin connects to `https://mcp.deviantly.ai/mcp/audience-insight` via OAuth. It queries structured public discussion analytics available to your Deviantly account and sends your research questions to that service.
+- **Read-only research**: All audience research tools are read-only; the only write action is an optional user-initiated feedback report. The plugin stores nothing locally and does not access your local files, email, or other accounts.
 - [Privacy Policy](https://deviantly.ai/privacy) · [Support](https://deviantly.ai/claude/support)
 
 ## License

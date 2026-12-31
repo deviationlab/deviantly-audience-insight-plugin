@@ -1,11 +1,11 @@
 ---
 name: find-pain-points
-description: Find and rank the top audience frustrations, problems, and friction points from high-engagement comments on TikTok and YouTube.
+description: Rank recurring customer frustrations, product defects, and price or quality objections from public audience feedback.
 ---
 
-Call `get_pain_point_candidates` (optionally paired with `mine_comments` for full context). Always use full country names when filtering.
+# Find Pain Points
 
-Synthesize and rank 3–7 concrete pain points weighted by `like_count` and `reply_count`. For each pain point include:
-- Core frustration in plain language.
-- Evidence count + highest-liked quote.
-- Concrete content/product angle to address it.
+1. Call `get_pain_point_candidates` scoped by `topic`, `video_id`, or `country` (default 30 days; widen to 60–90 days for niche topics).
+2. Deduplicate overlapping complaints into 3–6 ranked pain-point clusters ordered by engagement weight (`like_count` + `reply_count`).
+3. For each pain point, provide: Theme, Severity/Frequency, 1–2 verbatim evidence quotes with links, and a concrete product or messaging fix.
+4. If explicit pain-point candidates are sparse, follow up with `mine_comments` to inspect general feedback without inventing complaints.

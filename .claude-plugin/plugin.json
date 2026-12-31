@@ -1,27 +1,27 @@
 {
-  "name": "deviantly-audience-insight",
-  "displayName": "Deviantly – Audience Insight",
+  "name": "murmurly",
+  "displayName": "Murmurly - Audience Research",
   "version": "1.0.0",
-  "description": "Mine real TikTok and YouTube video comments to uncover evidence-backed audience signals, top praise, complaints, repeated questions, ranked pain points, and authentic purchase-intent winning messages—grounded strictly in real quotes without fabricated demographics.",
+  "description": "Uncover evidence-backed customer voice, recurring pain points, product objections, and purchase-intent questions across public short-form video discussions. Benchmark audience engagement signals, language distribution, and regional participation without fabricated demographics.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "repository": "https://github.com/deviationlab/deviantly-audience-insight-plugin",
+  "repository": "https://github.com/deviationlab/murmurly-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "audience-insight",
+    "murmurly",
     "audience-research",
-    "comment-mining",
     "voice-of-customer",
+    "customer-insights",
     "pain-points",
-    "purchase-intent",
     "buyer-intent",
+    "product-research",
+    "consumer-feedback",
     "copywriting",
-    "tiktok-comments",
-    "youtube-comments",
-    "marketing",
+    "messaging",
+    "social-listening",
     "claude-plugin"
   ]
 }

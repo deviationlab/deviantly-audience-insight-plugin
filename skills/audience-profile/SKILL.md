@@ -1,12 +1,13 @@
 ---
 name: audience-profile
-description: Build a real, evidence-backed audience profile from TikTok and YouTube comments (languages, countries, engagement patterns, top interests) without fabricated demographics.
+description: Profile observed audience engagement signals, language distribution, and active regions for a topic, country, or video without fabricating demographics.
 ---
 
-Call `get_audience_signals` (or `get_audience_brief` for a single round-trip snapshot). Always use full country names (e.g. `United States`, `Vietnam`) when filtering by country.
+# Audience Profile
 
-Report:
-- Exact comment count, videos covered, unique commenters, platform split (TikTok vs YouTube), and total/avg likes.
-- Observed language breakdown (noting `unknown_yt` means YouTube language was not tagged).
-- Active countries if joined via `topic` or `country`.
-- Persona hypotheses strictly grounded in quoted top-liked comments — explicitly state there are no hard age/gender/income demographics.
+1. Call `get_audience_brief` for a full single-call overview, or `get_audience_signals` for focused statistics.
+2. Report exact observed counts: total comments, unique commenters, videos covered, platform split, top languages, and active countries.
+3. Never fabricate age, gender, or income demographics; explicitly note that signals are derived strictly from observed discussion metadata.
+4. Highlight 3–5 representative verbatim quotes with engagement counts and source video links.
+
+- Provide full country names (`United States`, `Vietnam`, `United Kingdom`) or ISO-2 codes (`US`, `VN`, `GB`).

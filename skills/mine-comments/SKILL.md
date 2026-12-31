@@ -1,14 +1,11 @@
 ---
 name: mine-comments
-description: Mine top-liked TikTok and YouTube comments for a video or topic and group them into praise, complaints, questions, and buying objections.
+description: Synthesize top-engaged audience discussions into structured themes of praise, complaints, questions, and objections.
 ---
 
-Call `mine_comments` with `video_id` or `topic` (plus optional `platform`, `country` full name, `lang`, `limit`).
+# Audience Discussion Synthesis
 
-Organize the real comments into:
-1. Praise / positive sentiment (cite exact likes + quotes).
-2. Complaints / pushback.
-3. Repeated questions / confusion.
-4. Objections or hesitations.
-
-If `status` is `no_results`, say clearly no matching comments were found and never fabricate quotes.
+1. Call `mine_comments` filtered by `topic`, `video_id`, `search_text`, `country`, `platform`, or `lang`.
+2. Group returned verbatim entries into 4 clear buckets: Praise, Complaints, Questions, and Objections.
+3. Quote only real entries returned by the tool, citing `like_count`, `reply_count`, and `video_url`.
+4. If the tool returns `no_results`, state clearly that no matching discussions were found in the selected window and suggest widening `days` (up to 90) or broadening the keyword.

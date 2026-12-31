@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "deviantly-audience-insight": {
+    "murmurly": {
       "type": "http",
       "url": "https://mcp.deviantly.ai/mcp/audience-insight"
     }
