@@ -1,13 +1,14 @@
 {
   "name": "murmurly",
   "displayName": "Murmurly - Audience Research",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uncover evidence-backed customer voice, recurring pain points, product objections, and purchase-intent questions across public short-form video discussions. Benchmark audience engagement signals, language distribution, and regional participation without fabricated demographics.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
+  "privacyPolicyUrl": "https://deviantly.ai/privacy",
   "repository": "https://github.com/deviationlab/murmurly-claude-plugin",
   "license": "MIT",
   "keywords": [
